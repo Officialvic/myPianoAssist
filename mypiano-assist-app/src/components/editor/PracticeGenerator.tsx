@@ -161,10 +161,10 @@ Return ONLY valid JSON:
       {/* HEADER */}
       <div className="print:hidden">
         <h2 className="text-3xl font-bold mb-2">
-          MyPiano Assist
+          Precept upon Precept
         </h2>
         <p className="opacity-70">
-          Jazz practice generator with intelligence + export tools
+          "Jazz is not a what, it's a how." - Brandfor Marsails
         </p>
       </div>
 
@@ -172,7 +172,7 @@ Return ONLY valid JSON:
       <div className="print:hidden">
         <textarea
           className="w-full h-40 rounded-2xl bg-transparent border border-white/10 p-4"
-          placeholder="Describe your jazz lesson..."
+          placeholder="It's practice time! Enter a concept, technique, or song you'd like to work on. The more specific, the better!"
           value={input}
           onChange={(e) => setInput(e.target.value)}
         />
